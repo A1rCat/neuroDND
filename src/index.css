@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-dnd-dark: #0f172a;
+  --color-dnd-card: #1e293b;
+  --color-dnd-accent: #a855f7;
+}
