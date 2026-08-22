@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import LoreGenerator from './LoreGenerator.jsx'
-import './App.css'
 
 
 function App() {
